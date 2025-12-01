@@ -1,0 +1,5 @@
+used authentication '
+ install = npm i jsonwebtoke
+ check to token open website = jwt and copy the token code and paste
+ npm i cookies-parser
+ program run ==> npm run dev
